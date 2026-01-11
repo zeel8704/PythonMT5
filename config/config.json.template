@@ -1,0 +1,20 @@
+{
+    "mt5": {
+        "login": YOUR_LOGIN_HERE,
+        "password": "YOUR_PASSWORD_HERE",
+        "server": "YOUR_SERVER_HERE",
+        "path": ""
+    },
+    "trading": {
+        "default_symbol": "BTCUSD",
+        "default_volume": 0.01,
+        "default_deviation": 20,
+        "default_magic": 234000,
+        "default_sl_points": 100,
+        "default_tp_points": 100
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "logs/trading_bot.log"
+    }
+}
